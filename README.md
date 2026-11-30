@@ -62,6 +62,7 @@ Preencher durante a execução real dos testes (Passou / Falhou).
 | T07 | Reiniciar o jogo | Tabuleiro volta ao inicial | _ | |
 | T08 | Verificar empate | Empate identificado | _ | |
 | T09 | Atualizar a página | Abre sem erros | _ | |
+| T10 | observar se tem erros | fazer funcionar | _ | |
 
 ### Defeitos encontrados
 | ID | Descrição | Como reproduzir | Corrigido? |
