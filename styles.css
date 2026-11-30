@@ -1,0 +1,17 @@
+* { box-sizing: border-box; }
+body { font-family: system-ui, sans-serif; margin: 0; background: #f4f5f7; color: #222; }
+.game { max-width: 640px; margin: 0 auto; padding: 24px; text-align: center; }
+.game-area { display: flex; gap: 32px; justify-content: center; flex-wrap: wrap; }
+.board-row { display: flex; justify-content: center; }
+.square {
+  width: 80px; height: 80px; margin: -1px 0 0 -1px;
+  font-size: 32px; font-weight: bold; cursor: pointer;
+  background: #fff; border: 1px solid #999;
+}
+.square:hover { background: #eef3ff; }
+.square.win { background: #b7f0c0; }
+.status { margin: 12px 0; font-size: 18px; font-weight: 600; }
+.restart { margin-top: 16px; padding: 8px 16px; cursor: pointer; }
+.game-info { text-align: left; }
+.game-info ol { padding-left: 20px; }
+.game-info button { margin: 2px 0; cursor: pointer; }
