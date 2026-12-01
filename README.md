@@ -53,16 +53,16 @@ Preencher durante a execução real dos testes (Passou / Falhou).
 
 | Teste | Cenário | Resultado esperado | Resultado | Observações |
 |-------|---------|--------------------|-----------|-------------|
-| T01 | Abrir o jogo | Tabuleiro e informações exibidos | _ | |
-| T02 | Realizar uma jogada | Marca aparece na posição | _ | |
-| T03 | Jogadas alternadas | Alterna entre X e O | _ | |
-| T04 | Posição ocupada | Posição não é sobrescrita | _ | |
-| T05 | Sequência vencedora | Vencedor identificado | _ | |
-| T06 | Continuar após vitória | Novas jogadas bloqueadas | _ | |
-| T07 | Reiniciar o jogo | Tabuleiro volta ao inicial | _ | |
-| T08 | Verificar empate | Empate identificado | _ | |
-| T09 | Atualizar a página | Abre sem erros | _ | |
-| T10 | observar se tem erros | fazer funcionar | _ | |
+| T01 | Abrir o jogo | Tabuleiro e informações exibidos | Aprovado | |
+| T02 | Realizar uma jogada | Marca aparece na posição | Aprovado | |
+| T03 | Jogadas alternadas | Alterna entre X e O | Aprovado | |
+| T04 | Posição ocupada | Posição não é sobrescrita | Aprovado | |
+| T05 | Sequência vencedora | Vencedor identificado | Aprovado | |
+| T06 | Continuar após vitória | Novas jogadas bloqueadas | Aprovado | |
+| T07 | Reiniciar o jogo | Tabuleiro volta ao inicial | Aprovado | |
+| T08 | Verificar empate | Empate identificado | Aprovado | |
+| T09 | Atualizar a página | Abre sem erros | Aprovado | |
+| T10 | observar se tem erros | fazer funcionar | Aprovado | |
 
 ### Defeitos encontrados
 | ID | Descrição | Como reproduzir | Corrigido? |
